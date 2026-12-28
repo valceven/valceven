@@ -1,74 +1,73 @@
-![Royal-blue illustrated banner with a red Formula 1 car, Pikachu, a straw hat and espresso](assets/ceven-banner.svg)
+![Ceven’s blue banner with a Ferrari, Pikachu, a straw hat and espresso](assets/ceven-banner.svg)
 
 # Val Mykel Ceven Bolante
 
-**Full-Stack Software Engineer**  
-Web applications · Backend systems · AI-assisted development
+**Full-Stack Software Engineer**<br>Cebu, Philippines
 
-Philippines · [LinkedIn](https://www.linkedin.com/in/valceven/) · [Email](mailto:valmykelcevenbolante@gmail.com)
+[Portfolio](https://ceven-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/valceven/) · [Email](mailto:valmykelcevenbolante@gmail.com)
 
-I'm Ceven. I build web apps from the interface down to the database. I'm especially interested in how APIs, data access, and architecture choices make a system easier to maintain.
+I build ferry booking software at Hayahai. My favorite problems span the whole stack. When a total looks wrong, I follow the fare from the booking screen through the API to the database.
 
-<picture>
-  <img src="assets/blue-divider.svg" alt="" width="100%">
-</picture>
+<img src="assets/blue-divider.svg" alt="" width="100%">
 
 ## Experience
 
-### Hayahai (Oltek Solutions)
+### Hayahai · Oltek Solutions
 
-**Software Engineer** · Nov 2026–Present  
-I build and maintain features across React and Next.js interfaces, NestJS APIs, and PostgreSQL. My work includes integrating APIs, improving queries with Prisma and Kysely, and refactoring existing code.
+**Software Engineer**<br>May 2026–Present
 
-**Software Development Intern** · May 2025–Nov 2026  
-I contributed to feature development, bug fixes, and testing across the application.
+- Built fare breakdowns for passengers, vehicles and cargo, and added checks that flag errors before staff import rates from Excel.
+- Developed filters and export queries so staff can select trips for a sales report.
+- Worked on APIs that break down voyage sales by payment method so accounting teams can reconcile cash collections.
+- Review pull requests, assign tasks to interns and help them debug issues.
 
-*Work is summarized at a high level to respect confidentiality and NDA obligations.*
+**Junior Software Engineer**<br>Nov 2025–May 2026
+
+Built features for ferry staff while completing my computer science degree.
+
+**Software Development Intern**<br>May–Nov 2025
+
+Tested booking flows and worked with senior engineers on frontend and API changes.
+
+## Technical skills
+
+**Frontend** · `TypeScript` `React` `Next.js` `Tailwind CSS` `GSAP`
+
+**Backend** · `Node.js` `NestJS` `ASP.NET Core` `Python` `FastAPI`
+
+**Data** · `PostgreSQL` `Prisma` `Kysely`
+
+**Workflow** · `Git` `GitHub` `Codex` `Claude Code`
 
 ## Selected projects
 
-### Bitwise v2
-**Interactive learning platform**
+**[Ribeval Bakeshop](https://ceven-portfolio.vercel.app/projects/ribeval-bakeshop)**<br>Next.js, NestJS, Prisma, PostgreSQL
 
-A collaborative platform for computer science learning, with lessons, assessments, progress tracking, and interactive logic tools. Built around a React interface and a NestJS API with relational data managed through Prisma.
+A dropped connection can leave a cashier unsure whether a sale went through. The API recognizes a retry and returns the original sale without deducting stock twice.
 
-<sub>React · TypeScript · NestJS · PostgreSQL · Prisma</sub>
+**[Lending](https://ceven-portfolio.vercel.app/projects/lending)**<br>Next.js, ASP.NET Core, PostgreSQL
 
-[Frontend](https://github.com/One-Team-One-Goal/bitwise-ui) · [Backend](https://github.com/One-Team-One-Goal/bitwise-server)
+This loan tracking prototype preserves the original receipt. If staff reverse a June payment in July, the June report still shows the payment and July shows the correction.
 
-### HumAI
-**Rice quality analysis**
+**[HumAI · Rice Vision](https://ceven-portfolio.vercel.app/projects/humai)**<br>Raspberry Pi, Electron, FastAPI, React
 
-A collaborative research project connecting a Raspberry Pi imaging device, a Python inference API, and a React dashboard. My contributions span the device client, backend, and web interface.
-
-<sub>React · TypeScript · Electron · Python · FastAPI · YOLO</sub>
+For our thesis, I worked on image capture and built a gallery where reviewers can compare visible and infrared images for each batch of rice.
 
 [Dashboard](https://github.com/PhilRice-CITU/web-dashboard) · [API](https://github.com/PhilRice-CITU/api-server) · [Edge client](https://github.com/PhilRice-CITU/edge-client)
 
-## Stack & workflow
+**[Bitwise V2](https://ceven-portfolio.vercel.app/projects/bitwise)**<br>React, TypeScript, NestJS, PostgreSQL
 
-| Area | Technologies |
-| :--- | :--- |
-| Frontend | React, Next.js, TypeScript, Tailwind CSS |
-| Backend | Node.js, NestJS, REST APIs |
-| Data | PostgreSQL, Prisma, Kysely |
-| Development | Git, GitHub, Codex, Claude Code |
+Our team built a Boolean algebra lab where students can toggle inputs and trace how a carry bit moves through a binary adder.
 
-I use coding agents for focused implementation, refactoring, and debugging, supported by repository context, clear task boundaries, code review, and verification.
+[Frontend](https://github.com/One-Team-One-Goal/bitwise-ui) · [Backend](https://github.com/One-Team-One-Goal/bitwise-server)
 
-## Education
+## Education & credentials
 
-**Cebu Institute of Technology – University** · 2022–2026  
-BS Computer Science
+**Bachelor of Science in Computer Science** · Cum Laude<br>
+Cebu Institute of Technology – University · May 2026
 
-## Off the clock
-
-Ferrari on race weekends, espresso between builds, and One Piece after hours. Pikachu gets a spot on the team.
+PhilNITS FE Passer · TOPCIT Level 3 (twice)
 
 ---
 
-### Got something in mind? Let’s talk.
-
-I’m always up for a good conversation about tech, side projects, or what you’re building next.
-
-[Say hi on LinkedIn](https://www.linkedin.com/in/valceven/) · [Drop me an email](mailto:valmykelcevenbolante@gmail.com)
+Ferrari on race weekends, espresso between builds and One Piece after hours.
